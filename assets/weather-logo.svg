@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1f3d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a3a6e;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffe566;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#ffb800;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff8c00;stop-opacity:0.6" />
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffdd44;stop-opacity:0.35" />
+      <stop offset="100%" style="stop-color:#ffdd44;stop-opacity:0" />
+    </radialGradient>
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c2d8f5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#74b3f5;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#4090e0;stop-opacity:0.2" />
+    </linearGradient>
+    <clipPath id="roundedClip">
+      <rect width="400" height="400" rx="56" ry="56" />
+    </clipPath>
+    <filter id="cloudShadowFilter" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.18" />
+    </filter>
+    <filter id="sunGlowFilter" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="56" ry="56" fill="url(#bgGrad)" />
+  <ellipse cx="155" cy="178" rx="90" ry="90" fill="url(#sunGlow)" clip-path="url(#roundedClip)" />
+  <circle cx="310" cy="60" r="2" fill="#ffffff" opacity="0.4" />
+  <circle cx="340" cy="90" r="1.5" fill="#ffffff" opacity="0.3" />
+  <circle cx="290" cy="110" r="1" fill="#ffffff" opacity="0.25" />
+  <circle cx="355" cy="140" r="2" fill="#ffffff" opacity="0.2" />
+  <circle cx="50" cy="70" r="1.5" fill="#ffffff" opacity="0.3" />
+  <circle cx="70" cy="40" r="1" fill="#ffffff" opacity="0.2" />
+  <circle cx="330" cy="50" r="1" fill="#ffffff" opacity="0.35" />
+  <g transform="translate(155,178)" opacity="0.85">
+    <line x1="0" y1="-56" x2="0" y2="-72" stroke="#ffcc00" stroke-width="4" stroke-linecap="round" />
+    <line x1="0" y1="56" x2="0" y2="72" stroke="#ffcc00" stroke-width="4" stroke-linecap="round" />
+    <line x1="-56" y1="0" x2="-72" y2="0" stroke="#ffcc00" stroke-width="4" stroke-linecap="round" />
+    <line x1="56" y1="0" x2="72" y2="0" stroke="#ffcc00" stroke-width="4" stroke-linecap="round" />
+    <line x1="-39" y1="-39" x2="-50" y2="-50" stroke="#ffcc00" stroke-width="3" stroke-linecap="round" />
+    <line x1="39" y1="-39" x2="50" y2="-50" stroke="#ffcc00" stroke-width="3" stroke-linecap="round" />
+    <line x1="-39" y1="39" x2="-50" y2="50" stroke="#ffcc00" stroke-width="3" stroke-linecap="round" />
+    <line x1="39" y1="39" x2="50" y2="50" stroke="#ffcc00" stroke-width="3" stroke-linecap="round" />
+  </g>
+  <circle cx="155" cy="178" r="44" fill="url(#sunGrad)" filter="url(#sunGlowFilter)" />
+  <g filter="url(#cloudShadowFilter)">
+    <g transform="translate(185, 215)">
+      <rect x="0" y="28" width="148" height="44" rx="22" fill="url(#cloudGrad)" />
+      <circle cx="30" cy="40" r="30" fill="url(#cloudGrad)" />
+      <circle cx="72" cy="28" r="40" fill="url(#cloudGrad)" />
+      <circle cx="118" cy="36" r="30" fill="url(#cloudGrad)" />
+    </g>
+  </g>
+  <g opacity="0.88">
+    <line x1="222" y1="292" x2="210" y2="322" stroke="url(#rainGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="254" y1="296" x2="242" y2="326" stroke="url(#rainGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="286" y1="292" x2="274" y2="322" stroke="url(#rainGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="318" y1="296" x2="306" y2="326" stroke="url(#rainGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="238" y1="328" x2="226" y2="358" stroke="url(#rainGrad)" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+    <line x1="270" y1="332" x2="258" y2="360" stroke="url(#rainGrad)" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+    <line x1="302" y1="328" x2="290" y2="356" stroke="url(#rainGrad)" stroke-width="3" stroke-linecap="round" opacity="0.55" />
+  </g>
+</svg>
